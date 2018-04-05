@@ -1,5 +1,3 @@
-Sujet du hackathon 1
-
 Jeu de combat au tour par tour. Tout au clavier
 
 Chaque perso a ses pouvoirs spéciaux
